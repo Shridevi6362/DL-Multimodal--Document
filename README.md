@@ -4,14 +4,6 @@
   <strong>An AI-powered system for understanding complex documents through visual question answering, OCR, semantic retrieval, and large vision-language models.</strong>
 </p>
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Python-3.14-blue?logo=python" alt="Python">
-  <img src="https://img.shields.io/badge/PyTorch-2.16-ee4c2c?logo=pytorch" alt="PyTorch">
-  <img src="https://img.shields.io/badge/Transformers-Qwen2.5--VL-yellow" alt="Transformers">
-  <img src="https://img.shields.io/badge/PEFT-QLoRA-green" alt="PEFT">
-  <img src="https://img.shields.io/badge/Vector%20Search-FAISS-orange" alt="FAISS">
-  <img src="https://img.shields.io/badge/Interface-Streamlit-red?logo=streamlit" alt="Streamlit">
-</p>
 
 ---
 
