@@ -1,0 +1,2297 @@
+[
+  {
+    "question_id": "26167",
+    "question": "what is the page no or page mentioned ?",
+    "references": [
+      "2",
+      "page 2"
+    ],
+    "prediction": "2",
+    "exact_match": 1.0,
+    "anls": 1.0,
+    "latency_seconds": 4.773448705673218
+  },
+  {
+    "question_id": "59443",
+    "question": "What is the name of the University?",
+    "references": [
+      "Vanderbilt university",
+      "VANDERBILT UNIVERSITY"
+    ],
+    "prediction": "Vanderbilt University - The Living Endowment",
+    "exact_match": 0.0,
+    "anls": 0.5,
+    "latency_seconds": 1.602731466293335
+  },
+  {
+    "question_id": "21700",
+    "question": "What is the Expenses for Salaries for 1986?",
+    "references": [
+      "$123,110"
+    ],
+    "prediction": "$123,110",
+    "exact_match": 1.0,
+    "anls": 1.0,
+    "latency_seconds": 4.421079397201538
+  },
+  {
+    "question_id": "21704",
+    "question": "What is the Expenses for Publications for 1987?",
+    "references": [
+      "10,596",
+      "$10,596"
+    ],
+    "prediction": "3,987",
+    "exact_match": 0.0,
+    "anls": 0.0,
+    "latency_seconds": 4.200278043746948
+  },
+  {
+    "question_id": "21705",
+    "question": "What is the Expenses for Publications for 1986?",
+    "references": [
+      "3,700",
+      "$3,700"
+    ],
+    "prediction": "3,700",
+    "exact_match": 1.0,
+    "anls": 1.0,
+    "latency_seconds": 4.233164072036743
+  },
+  {
+    "question_id": "21699",
+    "question": "What is the Expenses for Salaries for 1987?",
+    "references": [
+      "$117,047"
+    ],
+    "prediction": "$117,047",
+    "exact_match": 1.0,
+    "anls": 1.0,
+    "latency_seconds": 4.471590757369995
+  },
+  {
+    "question_id": "21702",
+    "question": "What is the Expenses for Employee Benefits for 1987?",
+    "references": [
+      "$18,559",
+      "18,559"
+    ],
+    "prediction": "18,559",
+    "exact_match": 1.0,
+    "anls": 1.0,
+    "latency_seconds": 4.2376039028167725
+  },
+  {
+    "question_id": "21703",
+    "question": "What is the Expenses for Employee Benefits for 1986?",
+    "references": [
+      "23,453",
+      "$23,453"
+    ],
+    "prediction": "18,559",
+    "exact_match": 0.0,
+    "anls": 0.0,
+    "latency_seconds": 4.3401219844818115
+  },
+  {
+    "question_id": "21707",
+    "question": "What is the Expenses for Rent for 1987?",
+    "references": [
+      "9,154",
+      "$9,154"
+    ],
+    "prediction": "$0.42",
+    "exact_match": 0.0,
+    "anls": 0.0,
+    "latency_seconds": 4.260859966278076
+  },
+  {
+    "question_id": "21708",
+    "question": "What is the Expenses for Rent for 1986?",
+    "references": [
+      "9,020",
+      "$9,020"
+    ],
+    "prediction": "9,154",
+    "exact_match": 0.0,
+    "anls": 0.0,
+    "latency_seconds": 4.432406663894653
+  },
+  {
+    "question_id": "21710",
+    "question": "What is the Expenses for legal for 1987?",
+    "references": [
+      "8,399",
+      "$8,399"
+    ],
+    "prediction": "$0.42",
+    "exact_match": 0.0,
+    "anls": 0.0,
+    "latency_seconds": 4.3297340869903564
+  },
+  {
+    "question_id": "21711",
+    "question": "What is the Expenses for legal for 1986?",
+    "references": [
+      "1,354",
+      "$1,354"
+    ],
+    "prediction": "$0-",
+    "exact_match": 0.0,
+    "anls": 0.0,
+    "latency_seconds": 4.08086085319519
+  },
+  {
+    "question_id": "18611",
+    "question": "What is the PD ?",
+    "references": [
+      "5954 B"
+    ],
+    "prediction": "5954 B",
+    "exact_match": 1.0,
+    "anls": 1.0,
+    "latency_seconds": 3.9707887172698975
+  },
+  {
+    "question_id": "18612",
+    "question": "What is the CSF?",
+    "references": [
+      "721"
+    ],
+    "prediction": "5954 B",
+    "exact_match": 0.0,
+    "anls": 0.0,
+    "latency_seconds": 3.9396095275878906
+  },
+  {
+    "question_id": "18617",
+    "question": "What is the Net Pound Infeed?",
+    "references": [
+      "893"
+    ],
+    "prediction": "893",
+    "exact_match": 1.0,
+    "anls": 1.0,
+    "latency_seconds": 3.7453598976135254
+  },
+  {
+    "question_id": "18619",
+    "question": "What is the Net Pounds Out ?",
+    "references": [
+      "770"
+    ],
+    "prediction": "770",
+    "exact_match": 1.0,
+    "anls": 1.0,
+    "latency_seconds": 3.8136000633239746
+  },
+  {
+    "question_id": "18621",
+    "question": "What is the heading of the document ?",
+    "references": [
+      "CSF Run Sheet"
+    ],
+    "prediction": "CSF Run Sheet",
+    "exact_match": 1.0,
+    "anls": 1.0,
+    "latency_seconds": 3.8251800537109375
+  },
+  {
+    "question_id": "58700",
+    "question": "What is the PD?",
+    "references": [
+      "5960 c",
+      "5960 C"
+    ],
+    "prediction": "5960 C",
+    "exact_match": 1.0,
+    "anls": 1.0,
+    "latency_seconds": 3.9139790534973145
+  },
+  {
+    "question_id": "58702",
+    "question": "What is the percentage of net pounds out over net pounds infeed (handwritten)?",
+    "references": [
+      "83.4%"
+    ],
+    "prediction": "83.4%",
+    "exact_match": 1.0,
+    "anls": 1.0,
+    "latency_seconds": 4.005145311355591
+  },
+  {
+    "question_id": "58696",
+    "question": "What is the Net pounds Out?",
+    "references": [
+      "487"
+    ],
+    "prediction": "487",
+    "exact_match": 1.0,
+    "anls": 1.0,
+    "latency_seconds": 3.7652316093444824
+  },
+  {
+    "question_id": "58697",
+    "question": "What is the Net pounds Infeed?",
+    "references": [
+      "584"
+    ],
+    "prediction": "584",
+    "exact_match": 1.0,
+    "anls": 1.0,
+    "latency_seconds": 3.781449317932129
+  },
+  {
+    "question_id": "58699",
+    "question": "What is the CSF?",
+    "references": [
+      "721"
+    ],
+    "prediction": "7-28-94",
+    "exact_match": 0.0,
+    "anls": 0.0,
+    "latency_seconds": 4.120323657989502
+  },
+  {
+    "question_id": "58703",
+    "question": "What should be done prior to B-3?",
+    "references": [
+      "separate binder hydration in pulp",
+      "Separate Binder Hydration in pulp"
+    ],
+    "prediction": "SEPARATE BINDER HYDRATION IN PULP PRIOR TO B-3",
+    "exact_match": 0.0,
+    "anls": 0.7333333333333334,
+    "latency_seconds": 5.1511640548706055
+  },
+  {
+    "question_id": "50467",
+    "question": "What is the figure number?",
+    "references": [
+      "2",
+      "Figure 2"
+    ],
+    "prediction": "2",
+    "exact_match": 1.0,
+    "anls": 1.0,
+    "latency_seconds": 9.19030475616455
+  },
+  {
+    "question_id": "50468",
+    "question": "What is the footnote of the table in fig. 2?",
+    "references": [
+      "Energy recovered from the coal in the synthesis gas",
+      "*Energy recovered from the coal in the synthesis gas"
+    ],
+    "prediction": "i",
+    "exact_match": 0.0,
+    "anls": 0.0,
+    "latency_seconds": 9.044776201248169
+  },
+  {
+    "question_id": "50469",
+    "question": "What type of plant is SCGP 1?",
+    "references": [
+      "Demonstration plant"
+    ],
+    "prediction": "SCGP-1",
+    "exact_match": 0.0,
+    "anls": 0.0,
+    "latency_seconds": 9.401005268096924
+  },
+  {
+    "question_id": "43118",
+    "question": "what is the 'sales to customers' in 2010?",
+    "references": [
+      "$ 61,587",
+      "61,587"
+    ],
+    "prediction": "$61,587",
+    "exact_match": 1.0,
+    "anls": 1.0,
+    "latency_seconds": 4.350921154022217
+  },
+  {
+    "question_id": "43122",
+    "question": "What is the 'net earnings' for the year 2009?",
+    "references": [
+      "12,266"
+    ],
+    "prediction": "$12,266",
+    "exact_match": 1.0,
+    "anls": 1.0,
+    "latency_seconds": 4.229176759719849
+  },
+  {
+    "question_id": "43110",
+    "question": "What is the name of the company mentioned at the top of the page?",
+    "references": [
+      "Johnson & Johnson and subsidiaries"
+    ],
+    "prediction": "JOHNSON & JOHNSON AND SUBSIDIARIES",
+    "exact_match": 1.0,
+    "anls": 1.0,
+    "latency_seconds": 5.080735445022583
+  },
+  {
+    "question_id": "43131",
+    "question": "what was the amount incurred for 'restructuring' in 2009?",
+    "references": [
+      "1,073"
+    ],
+    "prediction": "1,073",
+    "exact_match": 1.0,
+    "anls": 1.0,
+    "latency_seconds": 4.0235066413879395
+  },
+  {
+    "question_id": "43134",
+    "question": "Which year shows a higher 'gross profit' ?",
+    "references": [
+      "2008"
+    ],
+    "prediction": "2010",
+    "exact_match": 0.0,
+    "anls": 0.5,
+    "latency_seconds": 3.9569430351257324
+  },
+  {
+    "question_id": "43136",
+    "question": "How much was the 'research and development expense' for the year 2009?",
+    "references": [
+      "6,986"
+    ],
+    "prediction": "$6,573,419",
+    "exact_match": 0.0,
+    "anls": 0.0,
+    "latency_seconds": 4.373254776000977
+  },
+  {
+    "question_id": "43144",
+    "question": "how much did the company earn in 2010 in terms of 'gross profits'?",
+    "references": [
+      "42,795"
+    ],
+    "prediction": "42,795",
+    "exact_match": 1.0,
+    "anls": 1.0,
+    "latency_seconds": 4.18265700340271
+  },
+  {
+    "question_id": "43163",
+    "question": "What is the year of 'Annual Report' mentioned at the bottom right of the statement?",
+    "references": [
+      "2010"
+    ],
+    "prediction": "2010",
+    "exact_match": 1.0,
+    "anls": 1.0,
+    "latency_seconds": 4.017260789871216
+  },
+  {
+    "question_id": "43167",
+    "question": "which year shows a higher 'diluted average shares outstanding' when compared to 2009?",
+    "references": [
+      "2008"
+    ],
+    "prediction": "2010",
+    "exact_match": 0.0,
+    "anls": 0.5,
+    "latency_seconds": 3.9391446113586426
+  },
+  {
+    "question_id": "42115",
+    "question": "What is the total intrinsic value of options exercised in 2010?",
+    "references": [
+      "$278 million"
+    ],
+    "prediction": "$ 2,411",
+    "exact_match": 0.0,
+    "anls": 0.0,
+    "latency_seconds": 4.205566883087158
+  },
+  {
+    "question_id": "42121",
+    "question": "What is the total intrinsic value of options exercised in 2009?",
+    "references": [
+      "$184 million"
+    ],
+    "prediction": "$ 506 million",
+    "exact_match": 0.0,
+    "anls": 0.7272727272727273,
+    "latency_seconds": 4.171647071838379
+  },
+  {
+    "question_id": "42128",
+    "question": "What is the total intrinsic value of options exercised in 2008?",
+    "references": [
+      "$506 million"
+    ],
+    "prediction": "$ 597",
+    "exact_match": 0.0,
+    "anls": 0.0,
+    "latency_seconds": 4.063949346542358
+  },
+  {
+    "question_id": "62001",
+    "question": "What is the page number?",
+    "references": [
+      "2",
+      "Page 2"
+    ],
+    "prediction": "2",
+    "exact_match": 1.0,
+    "anls": 1.0,
+    "latency_seconds": 4.189681529998779
+  },
+  {
+    "question_id": "62005",
+    "question": "Regarding what can they ask additional information on?",
+    "references": [
+      "the budget",
+      "Budget",
+      "The Budget"
+    ],
+    "prediction": "budget",
+    "exact_match": 1.0,
+    "anls": 1.0,
+    "latency_seconds": 4.101671457290649
+  },
+  {
+    "question_id": "52622",
+    "question": "What is the full form for NCCIU?",
+    "references": [
+      "North Carolina Center for International Understanding"
+    ],
+    "prediction": "NORTH CAROLINA CENTER FOR INTERNATIONAL UNDERSTANDING (NCCIU)",
+    "exact_match": 0.0,
+    "anls": 0.8983050847457628,
+    "latency_seconds": 5.039923191070557
+  },
+  {
+    "question_id": "52625",
+    "question": "Where are the delegates coming from?",
+    "references": [
+      "Eger, Hungary",
+      "Hungary"
+    ],
+    "prediction": "Eger, Hungary",
+    "exact_match": 1.0,
+    "anls": 1.0,
+    "latency_seconds": 3.8917794227600098
+  },
+  {
+    "question_id": "52629",
+    "question": "What date should the gift products be received by?",
+    "references": [
+      "May 10",
+      "May 10, 1995"
+    ],
+    "prediction": "May 10, 1995",
+    "exact_match": 1.0,
+    "anls": 1.0,
+    "latency_seconds": 4.470264911651611
+  },
+  {
+    "question_id": "52637",
+    "question": "What is the total pages scanned?",
+    "references": [
+      "1"
+    ],
+    "prediction": "1",
+    "exact_match": 1.0,
+    "anls": 1.0,
+    "latency_seconds": 3.654513359069824
+  },
+  {
+    "question_id": "52678",
+    "question": "What does EC stand for?",
+    "references": [
+      "Error Correct",
+      "Error correct"
+    ],
+    "prediction": "ERROR CORRECT",
+    "exact_match": 1.0,
+    "anls": 1.0,
+    "latency_seconds": 3.8103954792022705
+  },
+  {
+    "question_id": "52685",
+    "question": "How many cartons of Camels should the gift package contain?",
+    "references": [
+      "4",
+      "4 cartons"
+    ],
+    "prediction": "4",
+    "exact_match": 1.0,
+    "anls": 1.0,
+    "latency_seconds": 3.65714693069458
+  },
+  {
+    "question_id": "6044",
+    "question": "What type of research is conducted?",
+    "references": [
+      "Consumer Focus Groups"
+    ],
+    "prediction": "Consumer Focus Groups",
+    "exact_match": 1.0,
+    "anls": 1.0,
+    "latency_seconds": 3.8449976444244385
+  },
+  {
+    "question_id": "6020",
+    "question": "what is the individual or corporate name?",
+    "references": [
+      "Joseph Russ"
+    ],
+    "prediction": "Joseph Russ",
+    "exact_match": 1.0,
+    "anls": 1.0,
+    "latency_seconds": 3.7531917095184326
+  },
+  {
+    "question_id": "6024",
+    "question": "what is the effective date on the profile?",
+    "references": [
+      "4-24-01"
+    ],
+    "prediction": "4-24-01",
+    "exact_match": 1.0,
+    "anls": 1.0,
+    "latency_seconds": 4.239282608032227
+  },
+  {
+    "question_id": "6028",
+    "question": "what is the mailing address of the individual?",
+    "references": [
+      "P.O. Box 337"
+    ],
+    "prediction": "P.O.Box 337",
+    "exact_match": 0.0,
+    "anls": 0.9,
+    "latency_seconds": 4.14461874961853
+  },
+  {
+    "question_id": "6032",
+    "question": "what is the zipcode?",
+    "references": [
+      "24340"
+    ],
+    "prediction": "24340",
+    "exact_match": 1.0,
+    "anls": 1.0,
+    "latency_seconds": 3.9516489505767822
+  },
+  {
+    "question_id": "6035",
+    "question": "what is home telephone number of the individual?",
+    "references": [
+      "540-429-5766"
+    ],
+    "prediction": "546-499-5766",
+    "exact_match": 0.0,
+    "anls": 0.8,
+    "latency_seconds": 4.575725317001343
+  },
+  {
+    "question_id": "63685",
+    "question": "What is the table number?",
+    "references": [
+      "516",
+      "Table 516"
+    ],
+    "prediction": "516",
+    "exact_match": 1.0,
+    "anls": 1.0,
+    "latency_seconds": 4.096211671829224
+  },
+  {
+    "question_id": "63686",
+    "question": "Which is clinical center A ?",
+    "references": [
+      "Baltimore",
+      "A-Baltimore"
+    ],
+    "prediction": "A-Baltimore",
+    "exact_match": 1.0,
+    "anls": 1.0,
+    "latency_seconds": 4.1219260692596436
+  },
+  {
+    "question_id": "63687",
+    "question": "What is the no.of UC participants lost to follow-up in New York?",
+    "references": [
+      "3"
+    ],
+    "prediction": "6",
+    "exact_match": 0.0,
+    "anls": 0.0,
+    "latency_seconds": 3.962625741958618
+  },
+  {
+    "question_id": "63688",
+    "question": "What is the total number of participants lost to follow-up in Baltimore?",
+    "references": [
+      "0"
+    ],
+    "prediction": "0",
+    "exact_match": 1.0,
+    "anls": 1.0,
+    "latency_seconds": 3.9251883029937744
+  },
+  {
+    "question_id": "64701",
+    "question": "What type of report is this?",
+    "references": [
+      "ATTENDANCE REPORT",
+      "Attendance report"
+    ],
+    "prediction": "ATTENDANCE REPORT FOR MONTH OF:",
+    "exact_match": 0.0,
+    "anls": 0.5666666666666667,
+    "latency_seconds": 1.4726488590240479
+  },
+  {
+    "question_id": "64702",
+    "question": "Who should sign?",
+    "references": [
+      "SPECIAL CONSULTANT",
+      "Special consultant"
+    ],
+    "prediction": "R A T E N C P O F M H ( o b m i l d n r f h s w k g y ) u S v c W p 1 / . x 0 2 7",
+    "exact_match": 0.0,
+    "anls": 0.0,
+    "latency_seconds": 4.7687506675720215
+  },
+  {
+    "question_id": "64703",
+    "question": "What is the heading of the first column?",
+    "references": [
+      "DATE OF SERVICE",
+      "Date of service"
+    ],
+    "prediction": "Date of Service",
+    "exact_match": 1.0,
+    "anls": 1.0,
+    "latency_seconds": 1.0384323596954346
+  },
+  {
+    "question_id": "51506",
+    "question": "Whose name is written in the sheet?",
+    "references": [
+      "virginia chandler",
+      "VIRGINIA CHANDLER"
+    ],
+    "prediction": "Virginia Chandler",
+    "exact_match": 1.0,
+    "anls": 1.0,
+    "latency_seconds": 1.0506765842437744
+  },
+  {
+    "question_id": "51508",
+    "question": "Which ‘federation’ is mentioned in the sheet?",
+    "references": [
+      "federation of american societies for experimental biology",
+      "Federation of American societies for experimental biology"
+    ],
+    "prediction": "Federation of American Societies for Experimental Biology",
+    "exact_match": 1.0,
+    "anls": 1.0,
+    "latency_seconds": 1.7329120635986328
+  },
+  {
+    "question_id": "1693",
+    "question": "What is the date mentioned in the heading?",
+    "references": [
+      "April 3, 2017",
+      "Week of April 3, 2017"
+    ],
+    "prediction": "Week of April 3, 2017",
+    "exact_match": 1.0,
+    "anls": 1.0,
+    "latency_seconds": 4.508107662200928
+  },
+  {
+    "question_id": "1695",
+    "question": "Are there any names mentioned in the Witness?",
+    "references": [
+      "No",
+      "no",
+      "No EPA Witness"
+    ],
+    "prediction": "No EPA Witness (Statement requested)",
+    "exact_match": 0.0,
+    "anls": 0.0,
+    "latency_seconds": 4.253730773925781
+  },
+  {
+    "question_id": "1696",
+    "question": "What is the first HOT ISSUE mentioned?",
+    "references": [
+      "WIIN/WRDA (Matt)"
+    ],
+    "prediction": "WIIN/WRDA (Matt)",
+    "exact_match": 1.0,
+    "anls": 1.0,
+    "latency_seconds": 4.276742219924927
+  },
+  {
+    "question_id": "63045",
+    "question": "What is the name of the bank advertised?",
+    "references": [
+      "FIRST AMERICAN NATIONAL BANK",
+      "First American National Bank"
+    ],
+    "prediction": "FIRST AMERICAN NATIONAL BANK / 21 Convenient LOCATIONS MEMBER FEDERAL DEPOSIT INSURANCE CORPORATION Accounts insured to $15,000.00",
+    "exact_match": 0.0,
+    "anls": 0.0,
+    "latency_seconds": 6.656224727630615
+  },
+  {
+    "question_id": "63046",
+    "question": "How many locations does the bank have?",
+    "references": [
+      "21"
+    ],
+    "prediction": "21 Convenient Locations",
+    "exact_match": 0.0,
+    "anls": 0.0,
+    "latency_seconds": 3.941662311553955
+  },
+  {
+    "question_id": "40788",
+    "question": "What is the order number?",
+    "references": [
+      "49372"
+    ],
+    "prediction": "49372",
+    "exact_match": 1.0,
+    "anls": 1.0,
+    "latency_seconds": 2.3946640491485596
+  },
+  {
+    "question_id": "61131",
+    "question": "What is the name of the company?",
+    "references": [
+      "Maggs Bros. LTD",
+      "Maggs Bros. Ltd"
+    ],
+    "prediction": "MAGGS BROS.LTD",
+    "exact_match": 0.0,
+    "anls": 0.9285714285714286,
+    "latency_seconds": 3.0669186115264893
+  },
+  {
+    "question_id": "61133",
+    "question": "Who is the client?",
+    "references": [
+      "Dr. W. J. Darby"
+    ],
+    "prediction": "Dr. W.J. Darby",
+    "exact_match": 0.0,
+    "anls": 0.9166666666666666,
+    "latency_seconds": 3.1259241104125977
+  },
+  {
+    "question_id": "61135",
+    "question": "What type of maps do they specialize in?",
+    "references": [
+      "old maps",
+      "Old maps"
+    ],
+    "prediction": "OLD MAPS",
+    "exact_match": 1.0,
+    "anls": 1.0,
+    "latency_seconds": 2.7040116786956787
+  },
+  {
+    "question_id": "51753",
+    "question": "What is ‘table 2’ ?",
+    "references": [
+      "frequency distribution of sweetner usage",
+      "Frequency distribution of sweetner usage"
+    ],
+    "prediction": "FREQUENCY DISTRIBUTION OF SWEETNER USAGE",
+    "exact_match": 1.0,
+    "anls": 1.0,
+    "latency_seconds": 4.686602830886841
+  },
+  {
+    "question_id": "51765",
+    "question": "Among dieters and weight watchers, how many persons used sweetner ‘1-5 times’ ?",
+    "references": [
+      "382"
+    ],
+    "prediction": "382",
+    "exact_match": 1.0,
+    "anls": 1.0,
+    "latency_seconds": 3.98791766166687
+  },
+  {
+    "question_id": "51768",
+    "question": "Among dieters and weight watchers, how many persons used ‘31 or more times’ ?",
+    "references": [
+      "59"
+    ],
+    "prediction": "59",
+    "exact_match": 1.0,
+    "anls": 1.0,
+    "latency_seconds": 3.899010181427002
+  },
+  {
+    "question_id": "51769",
+    "question": "Among dieters and weight watchers, how many  persons used ‘21-30 times’ ?",
+    "references": [
+      "97"
+    ],
+    "prediction": "97",
+    "exact_match": 1.0,
+    "anls": 1.0,
+    "latency_seconds": 3.933884620666504
+  },
+  {
+    "question_id": "51770",
+    "question": "Among dieters and weight watchers, how many  persons used ‘11-20 times’ ?",
+    "references": [
+      "225"
+    ],
+    "prediction": "225",
+    "exact_match": 1.0,
+    "anls": 1.0,
+    "latency_seconds": 4.02161717414856
+  },
+  {
+    "question_id": "51771",
+    "question": "Among dieters and weight watchers, how many persons used ‘6-10 times’ ?",
+    "references": [
+      "128"
+    ],
+    "prediction": "128",
+    "exact_match": 1.0,
+    "anls": 1.0,
+    "latency_seconds": 4.0222227573394775
+  },
+  {
+    "question_id": "43790",
+    "question": "What is the year of review of pinnacle ultamet experience?",
+    "references": [
+      "2011"
+    ],
+    "prediction": "2011",
+    "exact_match": 1.0,
+    "anls": 1.0,
+    "latency_seconds": 3.8660967350006104
+  },
+  {
+    "question_id": "43796",
+    "question": "What are the ‘dates implanted’?",
+    "references": [
+      "2001~2008",
+      "2001 2008"
+    ],
+    "prediction": "2001~2008",
+    "exact_match": 1.0,
+    "anls": 1.0,
+    "latency_seconds": 4.288589000701904
+  },
+  {
+    "question_id": "43800",
+    "question": "How many ‘total implanted’?",
+    "references": [
+      "1100"
+    ],
+    "prediction": "2",
+    "exact_match": 0.0,
+    "anls": 0.0,
+    "latency_seconds": 3.58638596534729
+  },
+  {
+    "question_id": "43803",
+    "question": "How many’ no reported revisions’?",
+    "references": [
+      "1087 (98.8%)",
+      "1087"
+    ],
+    "prediction": "2",
+    "exact_match": 0.0,
+    "anls": 0.0,
+    "latency_seconds": 3.5971310138702393
+  },
+  {
+    "question_id": "43805",
+    "question": "How many ‘ no reported metal reaction revisions’?",
+    "references": [
+      "1094 (99.5%)",
+      "1094"
+    ],
+    "prediction": "2",
+    "exact_match": 0.0,
+    "anls": 0.0,
+    "latency_seconds": 3.6104631423950195
+  },
+  {
+    "question_id": "43813",
+    "question": "What is the percentage shown under ‘no reported revisions’?",
+    "references": [
+      "98.8%"
+    ],
+    "prediction": "(98.8%)",
+    "exact_match": 1.0,
+    "anls": 1.0,
+    "latency_seconds": 4.109362840652466
+  },
+  {
+    "question_id": "43815",
+    "question": "What is the percentage shown under ‘no reported metal reaction revisions’?",
+    "references": [
+      "99.5%"
+    ],
+    "prediction": "98.8%",
+    "exact_match": 0.0,
+    "anls": 0.0,
+    "latency_seconds": 3.992252826690674
+  },
+  {
+    "question_id": "56775",
+    "question": "What is the first month plotted along the x axis?",
+    "references": [
+      "Oct"
+    ],
+    "prediction": "Oct",
+    "exact_match": 1.0,
+    "anls": 1.0,
+    "latency_seconds": 3.5032835006713867
+  },
+  {
+    "question_id": "56776",
+    "question": "What is the last month plotted along the x axis?",
+    "references": [
+      "Mar"
+    ],
+    "prediction": "Mar",
+    "exact_match": 1.0,
+    "anls": 1.0,
+    "latency_seconds": 3.568773031234741
+  },
+  {
+    "question_id": "56777",
+    "question": "What is the share of high market in dec?",
+    "references": [
+      "1.5"
+    ],
+    "prediction": "3",
+    "exact_match": 0.0,
+    "anls": 0.0,
+    "latency_seconds": 3.5424013137817383
+  },
+  {
+    "question_id": "21035",
+    "question": "Who is the chairman for the 1981 Budget Update event at 12:00 noon?",
+    "references": [
+      "Dr. Schaefer"
+    ],
+    "prediction": "Dr. Schaefer",
+    "exact_match": 1.0,
+    "anls": 1.0,
+    "latency_seconds": 4.084986925125122
+  },
+  {
+    "question_id": "21036",
+    "question": "Who is the acting chairman?",
+    "references": [
+      "Mr. Arden Swisher"
+    ],
+    "prediction": "Mr. Arden Swisher",
+    "exact_match": 1.0,
+    "anls": 1.0,
+    "latency_seconds": 4.146139621734619
+  },
+  {
+    "question_id": "4962",
+    "question": "What is the Venue Name?",
+    "references": [
+      "Way Out Club"
+    ],
+    "prediction": "Way Out Club",
+    "exact_match": 1.0,
+    "anls": 1.0,
+    "latency_seconds": 3.802623748779297
+  },
+  {
+    "question_id": "4963",
+    "question": "What is the Venue Code?",
+    "references": [
+      "4397"
+    ],
+    "prediction": "2",
+    "exact_match": 0.0,
+    "anls": 0.0,
+    "latency_seconds": 3.5800564289093018
+  },
+  {
+    "question_id": "674",
+    "question": "what is the name of the company in the letter head?",
+    "references": [
+      "PEPSICO"
+    ],
+    "prediction": "PEPSICO",
+    "exact_match": 1.0,
+    "anls": 1.0,
+    "latency_seconds": 3.5453662872314453
+  },
+  {
+    "question_id": "675",
+    "question": "what is this notice about",
+    "references": [
+      "NOTICE OF ANNUAL MEETING OF SHAREHOLDERS"
+    ],
+    "prediction": "NOTICE OF ANNUAL MEETING OF SHAREHOLDERS",
+    "exact_match": 1.0,
+    "anls": 1.0,
+    "latency_seconds": 4.575949668884277
+  },
+  {
+    "question_id": "676",
+    "question": "who is the secretary of the company ?",
+    "references": [
+      "Larry D. Thompson"
+    ],
+    "prediction": "Larry D. Thompson",
+    "exact_match": 1.0,
+    "anls": 1.0,
+    "latency_seconds": 3.6865084171295166
+  },
+  {
+    "question_id": "677",
+    "question": "when is the meeting held ?",
+    "references": [
+      "May 3, 2006",
+      "may 3,  2006"
+    ],
+    "prediction": "Wednesday, May 3, 2006 at 9:00 a.m. local time",
+    "exact_match": 0.0,
+    "anls": 0.0,
+    "latency_seconds": 5.2351789474487305
+  },
+  {
+    "question_id": "678",
+    "question": "Where is the pepsico head quatered?",
+    "references": [
+      "Frito-Lay, Inc.,"
+    ],
+    "prediction": "7701 Legacy Drive, Plano, Texas",
+    "exact_match": 0.0,
+    "anls": 0.0,
+    "latency_seconds": 4.2427427768707275
+  },
+  {
+    "question_id": "42295",
+    "question": "what is the sales in 2004?",
+    "references": [
+      "470,832"
+    ],
+    "prediction": "470,832",
+    "exact_match": 1.0,
+    "anls": 1.0,
+    "latency_seconds": 3.367784261703491
+  },
+  {
+    "question_id": "42297",
+    "question": "what is the sales in 2006?",
+    "references": [
+      "447,099"
+    ],
+    "prediction": "447,099",
+    "exact_match": 1.0,
+    "anls": 1.0,
+    "latency_seconds": 3.4294252395629883
+  },
+  {
+    "question_id": "42300",
+    "question": "what is the sales in 2009?",
+    "references": [
+      "188,753"
+    ],
+    "prediction": "188,753",
+    "exact_match": 1.0,
+    "anls": 1.0,
+    "latency_seconds": 3.3855679035186768
+  },
+  {
+    "question_id": "42303",
+    "question": "what is the sales in 2012?",
+    "references": [
+      "110,854"
+    ],
+    "prediction": "110,854",
+    "exact_match": 1.0,
+    "anls": 1.0,
+    "latency_seconds": 3.4815022945404053
+  },
+  {
+    "question_id": "42304",
+    "question": "what is the sales in 2013?",
+    "references": [
+      "93,528"
+    ],
+    "prediction": "93,528",
+    "exact_match": 1.0,
+    "anls": 1.0,
+    "latency_seconds": 3.333813190460205
+  },
+  {
+    "question_id": "42296",
+    "question": "what is the sales in 2005?",
+    "references": [
+      "415,582"
+    ],
+    "prediction": "415,582",
+    "exact_match": 1.0,
+    "anls": 1.0,
+    "latency_seconds": 3.541201591491699
+  },
+  {
+    "question_id": "42298",
+    "question": "what is the sales in 2007?",
+    "references": [
+      "317,916"
+    ],
+    "prediction": "317,916",
+    "exact_match": 1.0,
+    "anls": 1.0,
+    "latency_seconds": 3.4230380058288574
+  },
+  {
+    "question_id": "42299",
+    "question": "what is the sales in 2008?",
+    "references": [
+      "277,946"
+    ],
+    "prediction": "277,946",
+    "exact_match": 1.0,
+    "anls": 1.0,
+    "latency_seconds": 3.3897082805633545
+  },
+  {
+    "question_id": "42301",
+    "question": "what is the sales in 2010?",
+    "references": [
+      "106,016"
+    ],
+    "prediction": "106,016",
+    "exact_match": 1.0,
+    "anls": 1.0,
+    "latency_seconds": 3.527378797531128
+  },
+  {
+    "question_id": "42302",
+    "question": "what is the sales in 2011?",
+    "references": [
+      "109,274"
+    ],
+    "prediction": "109,274",
+    "exact_match": 1.0,
+    "anls": 1.0,
+    "latency_seconds": 3.4197709560394287
+  },
+  {
+    "question_id": "43202",
+    "question": "What is printed below the logo in the bottom left corner?",
+    "references": [
+      "ACCUMYN CONSULTING",
+      "ACCUMYN consulting"
+    ],
+    "prediction": "Mrs. Herlihy-Paoli's Losses Diminishment in Household Services",
+    "exact_match": 0.0,
+    "anls": 0.0,
+    "latency_seconds": 4.329615116119385
+  },
+  {
+    "question_id": "43222",
+    "question": "What is the page number written in the bottom right corner?",
+    "references": [
+      "20"
+    ],
+    "prediction": "20",
+    "exact_match": 1.0,
+    "anls": 1.0,
+    "latency_seconds": 2.97487473487854
+  },
+  {
+    "question_id": "43226",
+    "question": "What is the minimum wage rate in Montana?",
+    "references": [
+      "$7.80/HOUR",
+      "$7.80/hour"
+    ],
+    "prediction": "$7.80/hour in Montana",
+    "exact_match": 0.0,
+    "anls": 0.0,
+    "latency_seconds": 3.588653326034546
+  },
+  {
+    "question_id": "43244",
+    "question": "What is the name of a person given in the title?",
+    "references": [
+      "MRS. HERLIHY-PAOLI",
+      "Mrs. Herlihy-Paoli"
+    ],
+    "prediction": "Mrs. Herlihy-Paoli's Losses Diminishment in Household Services",
+    "exact_match": 0.0,
+    "anls": 0.0,
+    "latency_seconds": 4.471004009246826
+  },
+  {
+    "question_id": "42102",
+    "question": "What is the title of the given bar graph?",
+    "references": [
+      "average age of product line",
+      "Average Age of Product Line"
+    ],
+    "prediction": "Average Age of Product Line",
+    "exact_match": 1.0,
+    "anls": 1.0,
+    "latency_seconds": 3.255002737045288
+  },
+  {
+    "question_id": "42104",
+    "question": "What does the numbers in the Y-axis indicate?",
+    "references": [
+      "average age of cards",
+      "Average Age of Cards"
+    ],
+    "prediction": "Average Age of Cards",
+    "exact_match": 1.0,
+    "anls": 1.0,
+    "latency_seconds": 3.2476277351379395
+  },
+  {
+    "question_id": "42105",
+    "question": "What is the name of the consulting agency given below the logo?",
+    "references": [
+      "accumyn",
+      "ACCUMYN",
+      "accumyn consulting"
+    ],
+    "prediction": "ACcumyn Consulting",
+    "exact_match": 1.0,
+    "anls": 1.0,
+    "latency_seconds": 3.1578805446624756
+  },
+  {
+    "question_id": "5413",
+    "question": "What kind of document is this?",
+    "references": [
+      "INTER-OFFICE CORRESPONDENCE"
+    ],
+    "prediction": "INTER-OFFICE CORRESPONDENCE",
+    "exact_match": 1.0,
+    "anls": 1.0,
+    "latency_seconds": 4.504176616668701
+  },
+  {
+    "question_id": "5416",
+    "question": "What is the date mentioned in the correspondence?",
+    "references": [
+      "June 9,  1980"
+    ],
+    "prediction": "June 9, 1980",
+    "exact_match": 1.0,
+    "anls": 1.0,
+    "latency_seconds": 4.353538274765015
+  },
+  {
+    "question_id": "5419",
+    "question": "Who is the sender of the correspondence ?",
+    "references": [
+      "H. N. Weinberg"
+    ],
+    "prediction": "H. N. Weinberg",
+    "exact_match": 1.0,
+    "anls": 1.0,
+    "latency_seconds": 4.147401809692383
+  },
+  {
+    "question_id": "5422",
+    "question": "What is the subject of this correspondence?",
+    "references": [
+      "GREENHOUSE PROGRAM"
+    ],
+    "prediction": "GREENHOUSE PROGRAM",
+    "exact_match": 1.0,
+    "anls": 1.0,
+    "latency_seconds": 3.788910150527954
+  },
+  {
+    "question_id": "56049",
+    "question": "What is the name of the advertising agency?",
+    "references": [
+      "leber Katz partners advertising",
+      "Leber Katz Partners Advertising",
+      "leber Katz partners"
+    ],
+    "prediction": "LEBER KATZ PARTNERS ADVERTISING",
+    "exact_match": 1.0,
+    "anls": 1.0,
+    "latency_seconds": 4.48917555809021
+  },
+  {
+    "question_id": "56050",
+    "question": "What is the name of the client?",
+    "references": [
+      "rjr/now",
+      "RJR/Now"
+    ],
+    "prediction": "RJR/Now",
+    "exact_match": 1.0,
+    "anls": 1.0,
+    "latency_seconds": 3.77559757232666
+  },
+  {
+    "question_id": "6003",
+    "question": "What is the procedure note number?",
+    "references": [
+      "98-04R4"
+    ],
+    "prediction": "98-04R4",
+    "exact_match": 1.0,
+    "anls": 1.0,
+    "latency_seconds": 4.328239917755127
+  },
+  {
+    "question_id": "6007",
+    "question": "What is the date on the procedure note?",
+    "references": [
+      "December 21,2000"
+    ],
+    "prediction": "December 21, 2000",
+    "exact_match": 0.0,
+    "anls": 0.9375,
+    "latency_seconds": 4.526552200317383
+  },
+  {
+    "question_id": "6010",
+    "question": "Name the materials for which this procedure note is given",
+    "references": [
+      "G14-9A and G19-33A"
+    ],
+    "prediction": "Tobacco",
+    "exact_match": 0.0,
+    "anls": 0.0,
+    "latency_seconds": 3.9110095500946045
+  },
+  {
+    "question_id": "55080",
+    "question": "Who is this message addressing?",
+    "references": [
+      "smokers",
+      "Smokers"
+    ],
+    "prediction": "SMOKERS!",
+    "exact_match": 1.0,
+    "anls": 1.0,
+    "latency_seconds": 4.259338617324829
+  },
+  {
+    "question_id": "55082",
+    "question": "Who have been trying to take advantage of the smokers for years?",
+    "references": [
+      "anti-smokers",
+      "Anti-smokers"
+    ],
+    "prediction": "anti-smokers",
+    "exact_match": 1.0,
+    "anls": 1.0,
+    "latency_seconds": 4.140127182006836
+  },
+  {
+    "question_id": "55084",
+    "question": "Who are the Smokers writing letters to?",
+    "references": [
+      "elected officials",
+      "Elected officials"
+    ],
+    "prediction": "Elected officials",
+    "exact_match": 1.0,
+    "anls": 1.0,
+    "latency_seconds": 4.1333208084106445
+  },
+  {
+    "question_id": "55085",
+    "question": "What is written within parentheses?",
+    "references": [
+      "see other side for details.",
+      "(See other side for details.)",
+      "See other side for details."
+    ],
+    "prediction": "For years, anti-smokers have been trying to take advantage of you just because you smoke! They've been raising your cigarette taxes. Discriminating against you in the workplace. Forbidding you to smoke in public places - even in your own home! They've been treating you like a second-class citizen. But it isn't working any more. Now smokers are fighting back. They're standing up for smokers' rights. Writing letters to elected officials. Speaking up at public hearings. And they're making a strong impact at every level - from Washington right down to local city and county government. You can be part of it all! (",
+    "exact_match": 0.0,
+    "anls": 0.0,
+    "latency_seconds": 17.129585027694702
+  },
+  {
+    "question_id": "55099",
+    "question": "What is the “time” given?",
+    "references": [
+      "7 p.m."
+    ],
+    "prediction": "7 p.m.",
+    "exact_match": 1.0,
+    "anls": 1.0,
+    "latency_seconds": 3.8363561630249023
+  },
+  {
+    "question_id": "55100",
+    "question": "What is the phone number given?",
+    "references": [
+      "1-800-681-7771",
+      "882-1360"
+    ],
+    "prediction": "2130-4147",
+    "exact_match": 0.0,
+    "anls": 0.0,
+    "latency_seconds": 4.440830230712891
+  },
+  {
+    "question_id": "49263",
+    "question": "What is the service provided by 'Container Services' for the frozen shipments from west coast to Hawaii ?",
+    "references": [
+      "ltl service",
+      "LTL Service",
+      "LTL"
+    ],
+    "prediction": "LTL service",
+    "exact_match": 1.0,
+    "anls": 1.0,
+    "latency_seconds": 4.087028980255127
+  },
+  {
+    "question_id": "49274",
+    "question": "Who is the new manager for  Edinburg Ice and Cold Storage ?",
+    "references": [
+      "esequiel granado",
+      "Esequiel Granado"
+    ],
+    "prediction": "Esequiel Granado",
+    "exact_match": 1.0,
+    "anls": 1.0,
+    "latency_seconds": 4.258133411407471
+  },
+  {
+    "question_id": "49279",
+    "question": "What is the title in the last rectangle ?",
+    "references": [
+      "available",
+      "Available"
+    ],
+    "prediction": "WANTED",
+    "exact_match": 0.0,
+    "anls": 0.0,
+    "latency_seconds": 4.048834800720215
+  },
+  {
+    "question_id": "49285",
+    "question": "What is the title in the first rectangle ?",
+    "references": [
+      "wanted",
+      "Wanted"
+    ],
+    "prediction": "NAMES IN THE NEWS, Continued",
+    "exact_match": 0.0,
+    "anls": 0.0,
+    "latency_seconds": 4.467010736465454
+  },
+  {
+    "question_id": "49292",
+    "question": "Which company has vacancies to the post of general manager and operating engineer?",
+    "references": [
+      "independent ice and cold storage co.",
+      "Independent Ice and Cold Storage Co."
+    ],
+    "prediction": "MERCHANTS TERMINAL CORPORATION",
+    "exact_match": 0.0,
+    "anls": 0.0,
+    "latency_seconds": 4.301802635192871
+  },
+  {
+    "question_id": "49297",
+    "question": "How many years of experience does the Refrigerated Warehouse Executive have ?",
+    "references": [
+      "20",
+      "20 years"
+    ],
+    "prediction": "20 years",
+    "exact_match": 1.0,
+    "anls": 1.0,
+    "latency_seconds": 4.080114126205444
+  },
+  {
+    "question_id": "49304",
+    "question": "Who is appointed President of Lewis Refrigeration Company?",
+    "references": [
+      "ronald f. meyer",
+      "Ronald F. Meyer"
+    ],
+    "prediction": "RONALD F. MEYER",
+    "exact_match": 1.0,
+    "anls": 1.0,
+    "latency_seconds": 4.530355930328369
+  },
+  {
+    "question_id": "49256",
+    "question": "What is the page number?",
+    "references": [
+      "-15-",
+      "15"
+    ],
+    "prediction": "15",
+    "exact_match": 1.0,
+    "anls": 1.0,
+    "latency_seconds": 3.9597320556640625
+  },
+  {
+    "question_id": "49257",
+    "question": "Who has been appointed the Vice president of 'Container services'?",
+    "references": [
+      "c. richard nelson",
+      "C. Richard Nelson"
+    ],
+    "prediction": "C. RICHARD NELSON",
+    "exact_match": 1.0,
+    "anls": 1.0,
+    "latency_seconds": 4.53754448890686
+  },
+  {
+    "question_id": "49101",
+    "question": "What is the heading at the top of the page?",
+    "references": [
+      "names in the news, continued",
+      "Names in the news, continued"
+    ],
+    "prediction": "NAMES IN THE NEWS, Continued",
+    "exact_match": 1.0,
+    "anls": 1.0,
+    "latency_seconds": 4.434996604919434
+  },
+  {
+    "question_id": "58570",
+    "question": "What is the page number?",
+    "references": [
+      "11"
+    ],
+    "prediction": "11",
+    "exact_match": 1.0,
+    "anls": 1.0,
+    "latency_seconds": 3.6799826622009277
+  },
+  {
+    "question_id": "58571",
+    "question": "What number written at the bottom right end of the page?",
+    "references": [
+      "50572 6283"
+    ],
+    "prediction": "11",
+    "exact_match": 0.0,
+    "anls": 0.0,
+    "latency_seconds": 3.682797908782959
+  },
+  {
+    "question_id": "7571",
+    "question": "what is the full form of (TDM)?",
+    "references": [
+      "TRADE DIRECT MARKETING"
+    ],
+    "prediction": "TRADE DIRECT MARKETING (TDM) PROGRAM",
+    "exact_match": 0.0,
+    "anls": 0.6470588235294117,
+    "latency_seconds": 4.405800104141235
+  },
+  {
+    "question_id": "7575",
+    "question": "What is the date on this information sheet ( the one on top left)?",
+    "references": [
+      "12/29/1999"
+    ],
+    "prediction": "12/29/1999",
+    "exact_match": 1.0,
+    "anls": 1.0,
+    "latency_seconds": 4.484511137008667
+  },
+  {
+    "question_id": "7585",
+    "question": "what is the name of chain corporate ?",
+    "references": [
+      "Gas America"
+    ],
+    "prediction": "Gas America",
+    "exact_match": 1.0,
+    "anls": 1.0,
+    "latency_seconds": 3.6536154747009277
+  },
+  {
+    "question_id": "7588",
+    "question": "what is the chain id no ?",
+    "references": [
+      "1353-00-00"
+    ],
+    "prediction": "1353-00-00",
+    "exact_match": 1.0,
+    "anls": 1.0,
+    "latency_seconds": 4.4557812213897705
+  },
+  {
+    "question_id": "7590",
+    "question": "what is the \"street adress(no po Box)\" ?",
+    "references": [
+      "409 N. Main St."
+    ],
+    "prediction": "409 N. Main St.",
+    "exact_match": 1.0,
+    "anls": 1.0,
+    "latency_seconds": 4.28513240814209
+  },
+  {
+    "question_id": "7595",
+    "question": "what is chain contact/title ?",
+    "references": [
+      "Stephanie White/CEO"
+    ],
+    "prediction": "Stephanie White/CEO",
+    "exact_match": 1.0,
+    "anls": 1.0,
+    "latency_seconds": 4.096829175949097
+  },
+  {
+    "question_id": "7611",
+    "question": "Is it a convenience store, supeermarket or tobacco store?",
+    "references": [
+      "Convenience Store",
+      "convenience store"
+    ],
+    "prediction": "Supermarket",
+    "exact_match": 0.0,
+    "anls": 0.0,
+    "latency_seconds": 3.6944527626037598
+  },
+  {
+    "question_id": "7612",
+    "question": "What is the total number of chain stores?",
+    "references": [
+      "59"
+    ],
+    "prediction": "59",
+    "exact_match": 1.0,
+    "anls": 1.0,
+    "latency_seconds": 3.6519699096679688
+  },
+  {
+    "question_id": "7613",
+    "question": "What is the average industry weekly store volume?",
+    "references": [
+      "530"
+    ],
+    "prediction": "530",
+    "exact_match": 1.0,
+    "anls": 1.0,
+    "latency_seconds": 3.74650239944458
+  },
+  {
+    "question_id": "7615",
+    "question": "What is the title of Bill Duffy in RJR?",
+    "references": [
+      "KAM"
+    ],
+    "prediction": "Bill Duffy",
+    "exact_match": 0.0,
+    "anls": 0.0,
+    "latency_seconds": 3.728752613067627
+  },
+  {
+    "question_id": "7616",
+    "question": "What is the type of mailing?",
+    "references": [
+      "Rollfold"
+    ],
+    "prediction": "Postcard",
+    "exact_match": 0.0,
+    "anls": 0.0,
+    "latency_seconds": 3.6763532161712646
+  },
+  {
+    "question_id": "7621",
+    "question": "What is the Voice mail number of Bill Duffy?",
+    "references": [
+      "66909"
+    ],
+    "prediction": "66909",
+    "exact_match": 1.0,
+    "anls": 1.0,
+    "latency_seconds": 3.9669454097747803
+  },
+  {
+    "question_id": "7624",
+    "question": "What is the fax no. for Bill Duffy?",
+    "references": [
+      "(317) 594-9462"
+    ],
+    "prediction": "(765) 737-6258",
+    "exact_match": 0.0,
+    "anls": 0.0,
+    "latency_seconds": 4.7953221797943115
+  },
+  {
+    "question_id": "6784",
+    "question": "What is the account no mentioned in this document?",
+    "references": [
+      "509977"
+    ],
+    "prediction": "509977",
+    "exact_match": 1.0,
+    "anls": 1.0,
+    "latency_seconds": 3.99790096282959
+  },
+  {
+    "question_id": "6785",
+    "question": "What is the amount paid?",
+    "references": [
+      "217.00"
+    ],
+    "prediction": "217.00",
+    "exact_match": 1.0,
+    "anls": 1.0,
+    "latency_seconds": 4.045618772506714
+  },
+  {
+    "question_id": "6814",
+    "question": "What is the account number?",
+    "references": [
+      "509977"
+    ],
+    "prediction": "509977",
+    "exact_match": 1.0,
+    "anls": 1.0,
+    "latency_seconds": 4.060257911682129
+  },
+  {
+    "question_id": "6815",
+    "question": "What is the voucher number?",
+    "references": [
+      "15360201"
+    ],
+    "prediction": "15360201",
+    "exact_match": 1.0,
+    "anls": 1.0,
+    "latency_seconds": 4.289571046829224
+  },
+  {
+    "question_id": "59962",
+    "question": "What is the Annex no.?",
+    "references": [
+      "1"
+    ],
+    "prediction": "1",
+    "exact_match": 1.0,
+    "anls": 1.0,
+    "latency_seconds": 3.4526588916778564
+  },
+  {
+    "question_id": "59963",
+    "question": "What is the recommended maximum acceptable daily intake of acephate?",
+    "references": [
+      "0.02"
+    ],
+    "prediction": "0.02",
+    "exact_match": 1.0,
+    "anls": 1.0,
+    "latency_seconds": 3.6674013137817383
+  },
+  {
+    "question_id": "59964",
+    "question": "What are the previous evaluation references for captafol?",
+    "references": [
+      "1970b, 1974b, 1975b"
+    ],
+    "prediction": "0.05",
+    "exact_match": 0.0,
+    "anls": 0.0,
+    "latency_seconds": 3.6978752613067627
+  },
+  {
+    "question_id": "59965",
+    "question": "What is the recommended maximum residue limit of captafol on Peanut hulls?",
+    "references": [
+      "2"
+    ],
+    "prediction": "0.05",
+    "exact_match": 0.0,
+    "anls": 0.0,
+    "latency_seconds": 3.6959168910980225
+  },
+  {
+    "question_id": "59972",
+    "question": "What is the pesticide used for Pineapple?",
+    "references": [
+      "captafol",
+      "Captafol"
+    ],
+    "prediction": "Pineapple (whole fruit)",
+    "exact_match": 0.0,
+    "anls": 0.0,
+    "latency_seconds": 3.9291350841522217
+  },
+  {
+    "question_id": "59974",
+    "question": "What is the recommended maximum acceptable daily intake of paraquat?",
+    "references": [
+      "0.002"
+    ],
+    "prediction": "0.002",
+    "exact_match": 1.0,
+    "anls": 1.0,
+    "latency_seconds": 3.707862138748169
+  },
+  {
+    "question_id": "59975",
+    "question": "What is the recommended maximum acceptable daily intake of dialifos?",
+    "references": [
+      "0.003"
+    ],
+    "prediction": "0.003",
+    "exact_match": 1.0,
+    "anls": 1.0,
+    "latency_seconds": 3.7162396907806396
+  },
+  {
+    "question_id": "59978",
+    "question": "What is the recommended maximum residue limit of phosalone on cherries?",
+    "references": [
+      "10"
+    ],
+    "prediction": "10",
+    "exact_match": 1.0,
+    "anls": 1.0,
+    "latency_seconds": 3.3955912590026855
+  },
+  {
+    "question_id": "59981",
+    "question": "What is the recommended maximum residue limit of diquat on Eggs?",
+    "references": [
+      "0.01"
+    ],
+    "prediction": "0.01**",
+    "exact_match": 1.0,
+    "anls": 1.0,
+    "latency_seconds": 3.6582248210906982
+  },
+  {
+    "question_id": "59984",
+    "question": "What are the previous evaluation references for leptophos?",
+    "references": [
+      "1975b, 1976b"
+    ],
+    "prediction": "0.001",
+    "exact_match": 0.0,
+    "anls": 0.0,
+    "latency_seconds": 3.703904628753662
+  },
+  {
+    "question_id": "59986",
+    "question": "What are the previous evaluation references for paraquat?",
+    "references": [
+      "1971b, 1973b"
+    ],
+    "prediction": "0.002",
+    "exact_match": 0.0,
+    "anls": 0.0,
+    "latency_seconds": 3.6950571537017822
+  },
+  {
+    "question_id": "64296",
+    "question": "What is the name of the company mentioned at the top?",
+    "references": [
+      "WARNER-LAMBERT COMPANY",
+      "Warner-Lambert company"
+    ],
+    "prediction": "Warner-Lambert Company",
+    "exact_match": 1.0,
+    "anls": 1.0,
+    "latency_seconds": 4.211807489395142
+  },
+  {
+    "question_id": "64298",
+    "question": "What is the journal of Publication?",
+    "references": [
+      "DIABETIC MEDICINE - JOURNAL OF DIABETES UK",
+      "Diabetic Medicine - Journal of Diabetes UK"
+    ],
+    "prediction": "Diabetic Medicine - Journal of Diabetes UK",
+    "exact_match": 1.0,
+    "anls": 1.0,
+    "latency_seconds": 4.455324411392212
+  },
+  {
+    "question_id": "64250",
+    "question": "What is SD?",
+    "references": [
+      "Standard Deviation",
+      "Standard deviation"
+    ],
+    "prediction": "Standard deviation",
+    "exact_match": 1.0,
+    "anls": 1.0,
+    "latency_seconds": 3.8199949264526367
+  },
+  {
+    "question_id": "50788",
+    "question": "What is the fare amount?",
+    "references": [
+      "200.00"
+    ],
+    "prediction": "200.00",
+    "exact_match": 1.0,
+    "anls": 1.0,
+    "latency_seconds": 4.403049468994141
+  },
+  {
+    "question_id": "50789",
+    "question": "What is the taxt amount?",
+    "references": [
+      "16.00"
+    ],
+    "prediction": "16.00",
+    "exact_match": 1.0,
+    "anls": 1.0,
+    "latency_seconds": 4.246804714202881
+  },
+  {
+    "question_id": "50790",
+    "question": "What is the total including tax?",
+    "references": [
+      "216.00"
+    ],
+    "prediction": "216.00",
+    "exact_match": 1.0,
+    "anls": 1.0,
+    "latency_seconds": 4.368932247161865
+  },
+  {
+    "question_id": "50791",
+    "question": "What is the name of the airline company?",
+    "references": [
+      "American Airlines",
+      "American airlines"
+    ],
+    "prediction": "American Airlines",
+    "exact_match": 1.0,
+    "anls": 1.0,
+    "latency_seconds": 3.967855453491211
+  },
+  {
+    "question_id": "63665",
+    "question": "What type of statement is it?",
+    "references": [
+      "FINANCIAL STATEMENT",
+      "Financial statement",
+      "FINANCIAL"
+    ],
+    "prediction": "FINANCIAL STATEMENT",
+    "exact_match": 1.0,
+    "anls": 1.0,
+    "latency_seconds": 4.6237945556640625
+  },
+  {
+    "question_id": "63666",
+    "question": "What is the actual salaries?",
+    "references": [
+      "110,141",
+      "$ 110,141"
+    ],
+    "prediction": "$ 110,141",
+    "exact_match": 1.0,
+    "anls": 1.0,
+    "latency_seconds": 5.056769609451294
+  },
+  {
+    "question_id": "63667",
+    "question": "What is the budgeted salaries?",
+    "references": [
+      "110,024",
+      "$ 110,024"
+    ],
+    "prediction": "$ 110,141",
+    "exact_match": 0.0,
+    "anls": 0.5,
+    "latency_seconds": 5.004632949829102
+  },
+  {
+    "question_id": "63668",
+    "question": "How much more is actual salaries more than budget?",
+    "references": [
+      "$ 117",
+      "117"
+    ],
+    "prediction": "$ 117",
+    "exact_match": 1.0,
+    "anls": 1.0,
+    "latency_seconds": 4.575544118881226
+  },
+  {
+    "question_id": "47697",
+    "question": "What is the title of the document?",
+    "references": [
+      "addendum to resume",
+      "Addendum to Resume",
+      "addendum to resume margarita nagy, m.s., r.d."
+    ],
+    "prediction": "Addendum to Resume MARGARITA NAGY, M.S., R.D.",
+    "exact_match": 1.0,
+    "anls": 1.0,
+    "latency_seconds": 5.5890843868255615
+  },
+  {
+    "question_id": "47702",
+    "question": "What is the date hand-written on the left side of the addendum ?",
+    "references": [
+      "feb. 1, 1981",
+      "Feb. 1, 1981"
+    ],
+    "prediction": "FEB. 1, 1981",
+    "exact_match": 1.0,
+    "anls": 1.0,
+    "latency_seconds": 4.938225984573364
+  },
+  {
+    "question_id": "47706",
+    "question": "Who is the first reference ?",
+    "references": [
+      "william r. beisel",
+      "William R. Beisel",
+      "william r. beisel, m.d."
+    ],
+    "prediction": "William R. Beisel, M.D.",
+    "exact_match": 1.0,
+    "anls": 1.0,
+    "latency_seconds": 4.692704916000366
+  },
+  {
+    "question_id": "47709",
+    "question": "Who is the president of 'the nutrition foundation, Inc.' ?.",
+    "references": [
+      "William J. Darby",
+      "William J. Darby, m.d., ph.d."
+    ],
+    "prediction": "William J. Darby, M.D., Ph.D.",
+    "exact_match": 1.0,
+    "anls": 1.0,
+    "latency_seconds": 4.981891632080078
+  },
+  {
+    "question_id": "47712",
+    "question": "Who is the last reference on the addendum?",
+    "references": [
+      "arvid wretlind",
+      "Arvid Wretlind",
+      "arvid wretlind, m.d."
+    ],
+    "prediction": "William J. Darby, M.D., Ph.D.",
+    "exact_match": 0.0,
+    "anls": 0.0,
+    "latency_seconds": 5.1007890701293945
+  },
+  {
+    "question_id": "47716",
+    "question": "What is the phone number of James L. Breeling ?",
+    "references": [
+      "(312) 751-6566"
+    ],
+    "prediction": "(212) 687-4830",
+    "exact_match": 0.0,
+    "anls": 0.0,
+    "latency_seconds": 5.157635450363159
+  },
+  {
+    "question_id": "47719",
+    "question": "What is the box number of 'memorial hospital'?",
+    "references": [
+      "257",
+      "Box 257"
+    ],
+    "prediction": "257",
+    "exact_match": 1.0,
+    "anls": 1.0,
+    "latency_seconds": 4.217831373214722
+  },
+  {
+    "question_id": "47727",
+    "question": "What is the ext. no. to get in touch with Arvid wretlind ?",
+    "references": [
+      "2166",
+      "Ext. 2166"
+    ],
+    "prediction": "(415) 420-4000, Ext. 2166",
+    "exact_match": 0.0,
+    "anls": 0.0,
+    "latency_seconds": 6.21155309677124
+  },
+  {
+    "question_id": "55363",
+    "question": "What is the heading of the first table?",
+    "references": [
+      "Annual Financial Statement 2011",
+      "Annual financial statement 2011"
+    ],
+    "prediction": "Annual Financial Statement 2011",
+    "exact_match": 1.0,
+    "anls": 1.0,
+    "latency_seconds": 4.44244647026062
+  },
+  {
+    "question_id": "55366",
+    "question": "What is the heading of the second table?",
+    "references": [
+      "Economic Growth",
+      "Economic growth"
+    ],
+    "prediction": "Economic Growth",
+    "exact_match": 1.0,
+    "anls": 1.0,
+    "latency_seconds": 3.9846112728118896
+  },
+  {
+    "question_id": "55367",
+    "question": "What is the name of the company in the first table?",
+    "references": [
+      "Cigfil Ltd."
+    ],
+    "prediction": "Cigfil Ltd.",
+    "exact_match": 1.0,
+    "anls": 1.0,
+    "latency_seconds": 4.085072755813599
+  },
+  {
+    "question_id": "55368",
+    "question": "What is the total income in the second table (Rs. Million)?",
+    "references": [
+      "820.1"
+    ],
+    "prediction": "820.1",
+    "exact_match": 1.0,
+    "anls": 1.0,
+    "latency_seconds": 3.9767959117889404
+  },
+  {
+    "question_id": "55369",
+    "question": "What is the growth in PBT (Rs. Million)?",
+    "references": [
+      "12.6"
+    ],
+    "prediction": "12.6",
+    "exact_match": 1.0,
+    "anls": 1.0,
+    "latency_seconds": 3.950866460800171
+  },
+  {
+    "question_id": "55370",
+    "question": "What is the growth in PAT (Rs. Million)?",
+    "references": [
+      "8.6"
+    ],
+    "prediction": "8.6",
+    "exact_match": 1.0,
+    "anls": 1.0,
+    "latency_seconds": 3.9489855766296387
+  },
+  {
+    "question_id": "63636",
+    "question": "What is the first subheading ?",
+    "references": [
+      "Mission"
+    ],
+    "prediction": "MISSION",
+    "exact_match": 1.0,
+    "anls": 1.0,
+    "latency_seconds": 1.582120418548584
+  },
+  {
+    "question_id": "63637",
+    "question": "What is the second subheading?",
+    "references": [
+      "Benefits"
+    ],
+    "prediction": "BENEFITS",
+    "exact_match": 1.0,
+    "anls": 1.0,
+    "latency_seconds": 1.8514869213104248
+  },
+  {
+    "question_id": "63638",
+    "question": "What is the name of the Society?",
+    "references": [
+      "ASPEN",
+      "Aspen"
+    ],
+    "prediction": "ASPEN",
+    "exact_match": 1.0,
+    "anls": 1.0,
+    "latency_seconds": 1.7536101341247559
+  },
+  {
+    "question_id": "50529",
+    "question": "What is the text at the bottom right side of page?",
+    "references": [
+      "B12 71401"
+    ],
+    "prediction": "B12 71401",
+    "exact_match": 1.0,
+    "anls": 1.0,
+    "latency_seconds": 4.17205548286438
+  },
+  {
+    "question_id": "50532",
+    "question": "What is the heading of the table?",
+    "references": [
+      "VFM smoker profile",
+      "VFM Smoker Profile"
+    ],
+    "prediction": "VFM SMOKER PROFILE",
+    "exact_match": 1.0,
+    "anls": 1.0,
+    "latency_seconds": 3.8117916584014893
+  },
+  {
+    "question_id": "62939",
+    "question": "What is the name of the company?",
+    "references": [
+      "THE NUTRITION FOUNDATION, INC.",
+      "The Nutrition Foundation, Inc."
+    ],
+    "prediction": "THE NUTRITION FOUNDATION, INC.",
+    "exact_match": 1.0,
+    "anls": 1.0,
+    "latency_seconds": 4.8017897605896
+  },
+  {
+    "question_id": "62940",
+    "question": "What type of financial statement is it?",
+    "references": [
+      "STATEMENT OF EXPENSES",
+      "Statement of Expenses"
+    ],
+    "prediction": "Statement of Expenses",
+    "exact_match": 1.0,
+    "anls": 1.0,
+    "latency_seconds": 4.088060140609741
+  },
+  {
+    "question_id": "62941",
+    "question": "What is the date of the statement",
+    "references": [
+      "DECEMBER 19, 1979",
+      "December 19, 1979"
+    ],
+    "prediction": "October 13-31, 1979 Australia",
+    "exact_match": 0.0,
+    "anls": 0.0,
+    "latency_seconds": 5.171912431716919
+  }
+]

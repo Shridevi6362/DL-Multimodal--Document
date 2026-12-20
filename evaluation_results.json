@@ -1,0 +1,7 @@
+{
+  "evaluated_samples": 200,
+  "exact_match": 0.685,
+  "anls": 0.7352768736539299,
+  "average_inference_seconds": 4.124708329439163,
+  "total_elapsed_seconds": 850.9978096485138
+}

@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+*.log
+
+# Virtual environments
+vqa_env/
+venv/
+.env
+
+# Large datasets and models
+datasets/
+checkpoints/
+hf_cache/
+lora_data/
+
+# Vector database
+vector_db/
+
+# Temporary files
+*.tmp
+.DS_Store
+
+# Intermediate predictions
+base_predictions.json
+validation_predictions.json

@@ -1,0 +1,13 @@
+torch
+torchvision
+transformers
+peft
+bitsandbytes
+accelerate
+qwen-vl-utils
+sentence-transformers
+faiss-cpu
+rank-bm25
+streamlit
+pillow
+numpy
